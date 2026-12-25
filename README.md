@@ -18,7 +18,7 @@ Attacker → Cowrie SSH honeypot (port 2222)
 
 | Service | Port | Purpose |
 |---------|------|---------|
-| Cowrie | 2222 | SSH honeypot — logs logins, commands, file downloads |
+| Cowrie | 2222 | SSH honeypot - logs logins, commands, file downloads |
 | PostgreSQL | 5432 | Stores sessions, login attempts, commands |
 | Collector (FastAPI) | 8000 | Tails Cowrie logs, enriches with geo, serves dashboard API |
 | Dashboard (Next.js) | 3000 | Visualizes attacker IPs, countries, top passwords, command history |
