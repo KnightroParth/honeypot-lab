@@ -53,26 +53,3 @@ npm run dev   # http://localhost:3000
 
 The dashboard calls `http://localhost:8000/api/stats` for summary cards and
 `/api/sessions/{id}/commands` for command history.
-
-## What you'll see
-
-- **Top attacker countries** (via ipapi.co lookup)
-- **Most attempted passwords** (root/toor, admin/password, etc.)
-- **Real commands** attackers type after they get in (`wget`, `curl`, `chmod`, crypto miners)
-- **Session timelines** with start/end times
-- **Telegram alert** when a session comes from outside your `ALERT_COUNTRIES` (default: IN)
-
-## Interview talking points
-
-- "I deployed a low-interaction honeypot (Cowrie) on a public VPS and captured real attacker behavior over 30 days."
-- "I built the ingestion pipeline myself — FastAPI tails Cowrie's JSONL logs, normalizes them into PostgreSQL, and the dashboard visualizes trends."
-- "I added geo-enrichment and Telegram alerts so I could respond to sessions from unexpected countries in near real-time."
-- "This taught me that attackers hit SSH within minutes of a VPS going public, and they almost always try the same 10 passwords."
-
-## Next steps
-
-- Add Cowrie `output_http` to push logs directly to the collector instead of file-tailing
-- Add a blocklist integration (auto-add abusive IPs to a cloud firewall)
-- Add malware download capture from Cowrie's `downloads` directory
-
-⚠️ Run this on an isolated VPS, never on your home PC or production network.
