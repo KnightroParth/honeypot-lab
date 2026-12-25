@@ -1,4 +1,4 @@
-# Honeypot Lab — Real Attacker Telemetry
+# Honeypot Lab - Real Attacker Telemetry
 
 A deployable SSH honeypot stack that captures real attacker sessions, stores
 them in PostgreSQL, and visualizes them in a React dashboard. Built as **Phase 2**
@@ -36,7 +36,7 @@ cp collector/.env.example .env
 docker compose up --build
 
 # 3. Open dashboard
-# http://localhost:3000  (start dashboard separately — see below)
+# http://localhost:3000  (start dashboard separately - see below)
 
 # 4. Attack the honeypot from another machine
 ssh -p 2222 root@<your-vps-ip>
